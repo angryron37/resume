@@ -1,6 +1,6 @@
 
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -45,6 +45,12 @@
   }
 }
 
+\newcommand{\Line}[2]{
+  \item\small{
+    \textbf{#1}{#2 \vspace{-2pt}}
+  }
+}
+
 \newcommand{\resumeSubheading}[4]{
   \vspace{-1pt}\item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
@@ -53,10 +59,13 @@
     \end{tabular*}\vspace{-5pt}
 }
 
-\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}}
 \usepackage{enumitem}
 \setlist[itemize]{label={}}   % Remove all bullets
 
+\newcommand{\resumeSubItemTwo}[2]{
+  \item{\textbf{#1}} #2 \vspace{-4pt}
+}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
@@ -70,7 +79,7 @@
 
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\Large Rohan Patil} & Email:\href{mailto:patilrohan76426@gmail.com} {patilrohan76426@gmail.com}\\
+  \textbf{\Large Rohan Patil} & Email:\href{mailto:patilrohan76426@gmail.com} { patilrohan76426@gmail.com}\\
   \href{https://www.linkedin.com/in/rohanpatil37}
   {linkedin.com/in/rohanpatil37} & Mobile: +91-85113-45641 \\
 \end{tabular*}
@@ -87,6 +96,21 @@
   \resumeSubHeadingListEnd
 
 
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+ \resumeSubItem{StegoGuard – High-Security Steganography Engine}
+{Engineered a covert communication tool in Python that securely embeds and encrypts data within images using AES-256 encryption and an edge-adaptive LSB algorithm, enhancing confidentiality and resistance to steganalysis.}
+
+\resumeSubItem{Gujarati Digit Recognition – CNN Implementation}
+{Developed and trained a convolutional neural network (CNN) using TensorFlow to classify handwritten Gujarati digits, achieving high-accuracy results on a dataset of over 20,500 images.}
+
+%     \resumeSubItem{Mac Setup}
+%       {Book that gives step by step instructions on setting up developer environment on Mac OS.}
+  \resumeSubHeadingListEnd
+
+
+
 %-----------EXPERIENCE-----------------
 \section{Experience}
   \resumeSubHeadingListStart
@@ -95,38 +119,63 @@
   {1-Stop Private Limited}{Remote}
   {Java Internship Program}{May 2025 -- June 2025}
 
-\resumeItemListStart
-\resumeItem{Core Java Programming}
-  {Worked on Java fundamentals including OOP principles, control structures, and exception handling}
-\resumeItem{Logic Development}
-  {Solved programming problems focusing on logical thinking and clean coding practices}
-\resumeItem{Code Analysis}
-  {Analyzed problem statements, validated outputs, and refined solutions under mentor guidance}
+\resumeItemListStart 
+\resumeSubItem{Java Development}
+{Developed and enhanced Java modules using OOP principles, collections, and exception handling, improving code quality through systematic debugging and refactoring.}
+
+
+
+
+
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
 
 
-%-----------PROJECTS-----------------
-\section{Projects}
-  \resumeSubHeadingListStart
-    \resumeSubItem{StegoGuard – High-Security Steganography Engine}
-      {Engineered a covert communication tool in Python that embeds and encrypts data within images using AES-256 encryption and an edge-adaptive LSB algorithm to ensure confidentiality and resist steganalysis.}
+%
+%--------PROGRAMMING SKILLS------------
+\section{Programming Skills}
 
-    \resumeSubItem{Gujarati Digit Recognition – CNN Implementation}
-      {CNN Implementation: Developed and trained a convolutional neural network (CNN) using TensorFlow to achieve high-accuracy classification of handwritten Gujarati digits from a dataset of over 20,500 images.}
- 
+\resumeSubHeadingListStart
+  \resumeSubItem{Programming Languages}
+{Java, Python, PHP, SQL, JavaScript}
+
+\resumeSubItem{Frameworks}
+{Laravel, Flask, Spring Boot}
+\resumeSubItem{Databases}
+{MongoDB, MySQL}
+
+
+\resumeSubItem{Tools \& Technologies}
+{AWS, Git, Burp Suite, Docker, Postman}
+
+
+\resumeSubItem{Core Areas}
+{Data Structures, Object-Oriented Programming, Secure Coding Basics}
 %     \resumeSubItem{Mac Setup}
 %       {Book that gives step by step instructions on setting up developer environment on Mac OS.}
   \resumeSubHeadingListEnd
 
-%
+      
 
-%--------PROGRAMMING SKILLS------------
+%--------PROGRAMMING virtual------------
 
-\section{Certifications \& Virtual Programs}
+\section{Virtual Programs}
 \resumeSubHeadingListStart
-    
+
+    \resumeSubheading
+      {Amazon Web Services (AWS)}{Remote}
+      {Solutions Architecture Job Simulation}{Completed 2025}
+      \resumeItemListStart
+        \resumeItem{Scalable Architecture Design}
+          {Designed a simple, scalable hosting architecture using AWS cloud best-practices.}
+        \resumeItem{Cloud Solution Planning}
+          {Applied core AWS services to build secure, reliable, and cost-efficient cloud solutions.}
+        \resumeItem{System Optimization}
+          {Evaluated performance and scalability tradeoffs to enhance overall cloud system robustness.}
+      \resumeItemListEnd
+
+
 
     \resumeSubheading
       {J.P. Morgan Chase \& Co.}{Remote}
@@ -136,24 +185,25 @@
           {Developed backend modules using Java, Spring, and REST APIs to enhance financial data systems.}
         \resumeItem{SQL Database Management}
           {Implemented relational database structures and optimized query performance for high-volume data.}
-        \resumeItem{Build Tools \& Message Queuing }
-          {Used Maven and message queues to streamline build automation and improve scalability.}
+       
         
-      \resumeItemListEnd
+\resumeItemListEnd
+\section{Certifications}
+ 
+\resumeSubHeadingListStart
+ \resumeSubItemTwo{CS50x: Introduction to Computer Science – Harvard University (2025)}
+  {}
+  
+  \resumeSubItemTwo{Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate}
+  {}
+  \resumeSubItemTwo{Oracle Data Platform 2025 Certified Foundations Associate}
+  {}
 
-    \resumeSubheading
-      {Deloitte Australia}{Remote}
-      {Cyber Virtual Experience Program}{Completed 2025}
-      \resumeItemListStart
-        \resumeItem{Computer Networking}
-          {Analyzed and interpreted network topologies for identifying potential security vulnerabilities.}
-        \resumeItem{Log Analysis}
-          {Investigated simulated cybersecurity incidents through forensic log review and anomaly detection.}
-          \resumeItem{Web Security}
-          {Evaluated website vulnerabilities and proposed mitigation strategies aligned with OWASP best practices.}
-      \resumeItemListEnd
 
-  \resumeSubHeadingListEnd
+ 
+
+\resumeSubHeadingListEnd
+
 
 
 %-----------PROJECTS-----------------
@@ -165,7 +215,7 @@
       {AI/ML Hackathon 2.0}{Vadodara, India}
       {Participant – National Level Hackathon, Parul University}{June 2025}
       \resumeItemListStart
-        \resumeItem{Participation }
+        \resumeItem{Participation}
           {Actively participated as \textbf{Team Leader} in a 36-hour AI/ML Hackathon organized by \textit{MyOnsite Healthcare} in collaboration with \textit{Parul University}. }
         \resumeItem{Contribution}
           {Proposed an idea integrating \textbf{machine learning models} for \textbf{predictive healthcare analytics} and \textbf{smart data processing} using \textbf{Python} and \textbf{TensorFlow}. }
@@ -174,21 +224,6 @@
 
 
   \resumeSubHeadingListEnd
-%--------PROGRAMMING SKILLS------------
-\section{Programming Skills}
- \resumeSubHeadingListStart
-   \item{
-     \textbf{Languages}{: Java, Python, SQL}
-     \hfill
-     \textbf{Frameworks}{: Flask, Spring}
-   }
-   \item{
-     \textbf{Areas of Interest}}{: Cybersecurity, Cloud Computing, Web Development}
-     \hfill
-     \textbf{Tools}{: AWS, Git, Burp Suite}
-     \textbf{
-   }
- \resumeSubHeadingListEnd
 
 
 %-------------------------------------------
